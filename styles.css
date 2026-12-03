@@ -1800,3 +1800,85 @@ main > section.sales-hero {
   margin-top: 0;
   margin-bottom: var(--space-lg);
 }
+/* ============================================================
+   28. HERO PROGRAM NAME (small line above the h1)
+   "Lose 10 in 3" set like an h3/h4 above "Lose 10 Pounds…".
+   ============================================================ */
+
+.sales-program-name {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(1.35rem, 3vw, 1.75rem);
+  line-height: 1.25;
+  letter-spacing: 0.02em;
+  color: var(--forest);
+  opacity: 0.85;
+  margin-bottom: var(--space-xs);
+}
+/* ============================================================
+   29. "IS THIS YOUR DAY" — H4 SUPPORT
+   h4 lines in the green section, gold on green. Consecutive
+   h4s get extra breathing room.
+   ============================================================ */
+
+.prose h4 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(1.15rem, 2.5vw, 1.35rem);
+  line-height: 1.35;
+  letter-spacing: -0.005em;
+  color: var(--forest);
+  margin-top: var(--space-md);
+  margin-bottom: 0.4rem;
+}
+
+.prose h4:first-child { margin-top: 0; }
+
+/* Two h4 lines in a row — give the second one more air */
+.prose h4 + h4 { margin-top: var(--space-lg); }
+
+.section-green .prose h4 { color: var(--gold); }
+/* Month 3 closing line — optional emphasis */
+.month-card .prose strong {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.1rem;
+  line-height: 1.45;
+  color: var(--forest);
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--gold-soft);
+}
+/* ============================================================
+   30. INVESTMENTS — "And about December" block
+   ============================================================ */
+
+.price-december {
+  margin-top: var(--space-xl);
+  padding-top: var(--space-lg);
+  border-top: 1px solid var(--gold-soft);
+}
+/* ============================================================
+   31. QUESTIONS — contact line under the FAQ
+   ============================================================ */
+
+.faq-contact {
+  margin-top: var(--space-lg);
+  text-align: center;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--ink);
+}
+
+.faq-contact a {
+  color: var(--forest);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: color var(--transition);
+}
+
+.faq-contact a:hover {
+  color: var(--gold);
+}
