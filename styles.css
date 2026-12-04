@@ -1882,3 +1882,32 @@ main > section.sales-hero {
 .faq-contact a:hover {
   color: var(--gold);
 }
+/* ============================================================
+   32. INTRODUCING LOSE 10 IN 3 — sand section
+   ============================================================ */
+
+.section-sand {
+  background-color: #eee3d6;
+  border-top: 1px solid var(--gold-soft);
+  border-bottom: 1px solid var(--gold-soft);
+}
+
+/* Emphasis lines inside the intro copy */
+.intro-strong {
+  font-family: var(--font-display);
+  font-size: clamp(1.15rem, 2.5vw, 1.35rem);
+  line-height: 1.4;
+  color: var(--forest);
+  margin-top: var(--space-md);
+}
+
+.intro-strong strong {
+  font-weight: 600;
+}
+
+/* The walk-away list */
+.checklist--intro {
+  max-width: 620px;
+  margin-inline: auto;
+  margin-top: var(--space-md);
+}
