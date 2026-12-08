@@ -1971,3 +1971,10 @@ main > section.sales-hero {
   font-size: clamp(1.25rem, 3vw, 1.6rem);
   margin-bottom: 0;
 }
+/* ============================================================
+   37. HERO — intake note under the CTA (dark text on cream)
+   ============================================================ */
+
+.sales-hero .section-note {
+  color: var(--ink);
+}
