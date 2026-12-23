@@ -1978,3 +1978,399 @@ main > section.sales-hero {
 .sales-hero .section-note {
   color: var(--ink);
 }
+/* ============================================================
+   38. AUDIT-STYLE WAITLIST PAGE
+   Long-form layout inspired by jereshiahawk.com/business-audit
+   Keeps the Glow With Trudie palette & typography.
+   ============================================================ */
+
+/* ---------- 38.1 Audit hero (split: copy left, form right) ---------- */
+.audit-hero {
+  padding-block: var(--space-xl) var(--space-2xl);
+  background-color: var(--cream);
+}
+
+.audit-hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-xl);
+  align-items: start;
+}
+
+.audit-hero-copy {
+  text-align: left;
+}
+
+.audit-eyebrow {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--forest);
+  opacity: 0.7;
+  margin-bottom: var(--space-sm);
+}
+
+.audit-headline {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2.6rem, 9vw, 5rem);
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+  color: var(--forest);
+  margin-bottom: var(--space-sm);
+}
+
+.audit-subheadline {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(1.15rem, 2.4vw, 1.6rem);
+  line-height: 1.35;
+  color: var(--forest);
+  opacity: 0.85;
+  margin-bottom: var(--space-md);
+}
+
+.audit-lead {
+  font-family: var(--font-body);
+  font-size: clamp(1rem, 2vw, 1.1875rem);
+  line-height: 1.6;
+  color: var(--ink);
+  margin-bottom: var(--space-md);
+}
+
+.audit-scarcity {
+  font-family: var(--font-body);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--forest);
+  margin-bottom: var(--space-lg);
+}
+
+.audit-scarcity strong {
+  font-weight: 600;
+}
+
+.audit-hero-copy .btn {
+  margin-bottom: var(--space-xl);
+}
+
+.audit-hero-figure {
+  margin: 0;
+}
+
+.audit-hero-figure img {
+  width: 100%;
+  max-height: 520px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: var(--radius-lg);
+  border: 4px solid var(--gold);
+  box-shadow: 0 20px 40px rgba(13, 59, 42, 0.12);
+}
+
+.audit-hero-form {
+  width: 100%;
+}
+
+.audit-hero-form .form-embed {
+  max-width: 100%;
+  margin: 0;
+}
+
+/* ---------- 38.2 Audit sections ---------- */
+.audit-section {
+  padding-block: var(--space-2xl);
+  background-color: var(--cream);
+}
+
+.audit-section--alt {
+  background-color: var(--cream-dark);
+  border-top: 1px solid var(--gold-soft);
+  border-bottom: 1px solid var(--gold-soft);
+}
+
+.audit-section--green {
+  background-color: var(--forest);
+  color: var(--cream);
+}
+
+.audit-section--green .audit-section-headline,
+.audit-section--green .audit-section-body {
+  color: var(--cream);
+}
+
+.audit-section-headline {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  margin-bottom: var(--space-md);
+  color: var(--forest);
+}
+
+.audit-section-body {
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  margin-bottom: var(--space-lg);
+  color: var(--ink);
+}
+
+/* ---------- 38.3 Pain list ("This is for you if") ---------- */
+.audit-pain-list {
+  list-style: none;
+  margin-bottom: var(--space-lg);
+}
+
+.audit-pain-list li {
+  position: relative;
+  padding-left: 1.6rem;
+  margin-bottom: 1em;
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  color: var(--ink);
+}
+
+.audit-pain-list li:last-child {
+  margin-bottom: 0;
+}
+
+.audit-pain-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--gold);
+}
+
+/* ---------- 38.4 Statement lines ---------- */
+.audit-statement {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.2rem;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+  color: var(--forest);
+  text-align: center;
+  margin-block: var(--space-lg);
+  padding-block: var(--space-sm);
+  border-top: 1px solid var(--gold-soft);
+  border-bottom: 1px solid var(--gold-soft);
+}
+
+.audit-section--green .audit-statement {
+  color: var(--gold);
+  border-color: rgba(201, 169, 110, 0.4);
+}
+
+/* ---------- 38.5 Deliverables ---------- */
+.audit-deliverables {
+  list-style: none;
+}
+
+.audit-deliverables li {
+  position: relative;
+  padding-left: 1.5rem;
+  margin-bottom: 1em;
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  color: var(--cream);
+}
+
+.audit-deliverables li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.7em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--gold);
+}
+
+.audit-deliverables strong {
+  font-weight: 600;
+  color: var(--gold);
+}
+
+/* ---------- 38.6 About / credentials ---------- */
+.audit-about-story {
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.8;
+  margin-bottom: var(--space-md);
+}
+
+.audit-credentials {
+  margin-top: var(--space-lg);
+  font-size: 0.8125rem;
+  letter-spacing: 0.04em;
+  opacity: 0.7;
+  font-style: italic;
+  margin-bottom: var(--space-lg);
+}
+
+/* ---------- 38.7 Logo row (reuses existing logo styles but scoped) ---------- */
+.audit-logo-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.75rem 1.5rem;
+  align-items: start;
+  justify-items: center;
+}
+
+.audit-logo-figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  width: 100%;
+  text-align: center;
+}
+
+.audit-logo-item {
+  width: 100%;
+  max-width: 150px;
+  max-height: 50px;
+  height: auto;
+  object-fit: contain;
+  filter: grayscale(1);
+  opacity: 0.6;
+  transition: opacity var(--transition);
+}
+
+.audit-logo-figure:hover .audit-logo-item {
+  opacity: 0.95;
+}
+
+.audit-logo-figure figcaption {
+  font-family: var(--font-body);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  line-height: 1.4;
+  color: var(--forest);
+  opacity: 0.6;
+}
+
+/* ---------- 38.8 Testimonial card ---------- */
+.audit-testimonial-card {
+  background-color: rgba(255, 255, 255, 0.06);
+  border-left: 4px solid var(--gold);
+  border-radius: var(--radius);
+  padding: var(--space-lg);
+}
+
+.audit-testimonial-card blockquote {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.35rem;
+  line-height: 1.5;
+  color: var(--cream);
+  margin-bottom: var(--space-sm);
+}
+
+.audit-testimonial-card figcaption {
+  font-family: var(--font-body);
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: var(--cream);
+  opacity: 0.85;
+}
+
+/* ---------- 38.9 Final CTA ---------- */
+.audit-final-cta {
+  text-align: center;
+}
+
+.audit-final-cta .form-embed {
+  margin-inline: auto;
+}
+
+/* ---------- 38.10 Responsive ---------- */
+@media (min-width: 768px) {
+  .audit-hero-grid {
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: clamp(2rem, 5vw, 4rem);
+    align-items: start;
+  }
+
+  .audit-hero-form {
+    position: sticky;
+    top: 100px;
+  }
+
+  .audit-logo-row {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: clamp(1rem, 2.5vw, 2rem);
+  }
+
+  .audit-logo-item {
+    max-width: 135px;
+    max-height: 46px;
+  }
+
+  .audit-section-headline {
+    font-size: 3rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .audit-headline {
+    font-size: 5rem;
+  }
+}
+/* ============================================================
+   39. WAITLIST — HERO LAYOUT + FORM BUTTON PADDING
+   ============================================================ */
+
+/* Hero grid: two columns, vertically centered on desktop */
+.audit-hero-grid {
+  align-items: center;
+}
+
+/* Photo above copy on mobile, right column on desktop */
+.audit-hero-figure {
+  margin: 0;
+  order: -1;
+}
+
+@media (min-width: 768px) {
+  .audit-hero-figure {
+    order: 0;
+  }
+}
+
+/* Remove extra bottom margin from hero CTA (form no longer below it) */
+.audit-hero-copy .btn {
+  margin-bottom: 0;
+}
+
+/* Form submit button: 14px top & bottom padding */
+#join-form .form-embed .formkit-submit,
+#work-with-me .form-embed .formkit-submit {
+  padding-top: 14px !important;
+  padding-bottom: 14px !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  height: auto !important;
+  line-height: 1.2 !important;
+}
+
+/* Inner span: remove top/bottom padding so total is 14px */
+#join-form .form-embed .formkit-submit > span,
+#work-with-me .form-embed .formkit-submit > span {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  padding-left: 2rem !important;
+  padding-right: 2rem !important;
+}
